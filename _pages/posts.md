@@ -1,6 +1,6 @@
 ---
 title: "博客"
 permalink: /posts/
-layout: posts
+layout: archive
 ---
 

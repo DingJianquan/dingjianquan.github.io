@@ -1,6 +1,6 @@
 ---
 title: "游戏"
-permalink: /about/
+permalink: /games/
 layout: single
 ---
 
